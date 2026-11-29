@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "ItzMrazotyaLin",
-  "seed": "#4D548B",
+  "seed": "#575B8B",
   "seedFromAvatar": true,
   "scheme": "tonalSpot",
   "motion": true,
@@ -17,16 +17,13 @@
     "wave",
     "buttons"
   ],
-  "hidden": [
-    "socials",
-    "streak"
-  ],
+  "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "itzmr",
-    "subtitle": "I like modifying Windows :)",
+    "name": "",
+    "subtitle": "I like modifying Windows",
     "typing": true,
-    "avatarShape": "cookie12",
+    "avatarShape": "cookie",
     "chips": [
       {
         "icon": "location_on",
@@ -39,7 +36,7 @@
     "items": [
       {
         "icon": "person",
-        "label": "Developer"
+        "label": "Developer and designer"
       },
       {
         "icon": "code",
@@ -71,16 +68,16 @@
         "title": "Want to learn",
         "items": [
           {
-            "icon": "terminal",
-            "label": "PowerShell"
+            "icon": "brand:rust",
+            "label": "Rust"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
           },
           {
             "icon": "brand:github",
-            "label": "C# + AvaloniaUI"
-          },
-          {
-            "icon": "brand:supabase",
-            "label": "Java"
+            "label": "C#"
           }
         ]
       }
@@ -89,23 +86,17 @@
   "projects": {
     "source": "manual",
     "repos": [
-      "Moderatio",
       "Restartify",
+      "nebulavisuals",
       "clearifyos-installer",
-      "AndroWallp"
+      "pb95-lang-patcher"
     ],
     "overrides": {
-      "Moderatio": {
-        "shape": "gem"
-      },
-      "clearifyos-installer": {
-        "icon": "download"
-      },
-      "AndroWallp": {
-        "icon": "add_photo_alternate"
+      "Restartify": {
+        "icon": "brand:openjdk"
       }
     },
-    "empty": "No description here.",
+    "empty": "No description yet.",
     "fork": "Fork"
   },
   "stats": {
@@ -129,15 +120,11 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/"
+        "url": "https://t.me/itzmrazotyalin"
       },
       {
         "icon": "brand:discord",
-        "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
+        "url": "https://discord.com/itzmrazotyalin"
       }
     ],
     "variant": "chip",
@@ -149,7 +136,7 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://itzmrazotyalin.github.io",
+        "url": "https://example.com",
         "style": "filled"
       },
       {
