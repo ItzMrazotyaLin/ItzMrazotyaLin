@@ -1,7 +1,7 @@
 {
- "key": "93369c8f",
+ "key": "512d68f8",
  "stars": 0,
- "contributions": 131,
+ "contributions": 132,
  "repos": 12,
  "followers": 3,
  "languages": [
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 30,
     "today": true
    },
@@ -128,10 +128,28 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 7
  },
  "pins": [
+  {
+   "name": "Restartify",
+   "url": "https://github.com/ItzMrazotyaLin/Restartify",
+   "text": "A Paper plugin that notifies players about a server restart",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "nebulavisuals",
+   "url": "https://github.com/ItzMrazotyaLin/nebulavisuals",
+   "text": "Визуальный мод на Minecraft",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
   {
    "name": "clearifyos-installer",
    "url": "https://github.com/ItzMrazotyaLin/clearifyos-installer",
@@ -139,15 +157,6 @@
    "fork": false,
    "stars": 0,
    "language": "C#",
-   "topics": []
-  },
-  {
-   "name": "AndroWallp",
-   "url": "https://github.com/ItzMrazotyaLin/AndroWallp",
-   "text": "An app that lets you set up and flexibly customize live wallpapers on Android.",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
    "topics": []
   },
   {
