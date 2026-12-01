@@ -2,25 +2,25 @@
   "version": 1,
   "login": "ItzMrazotyaLin",
   "seed": "#575B8B",
-  "seedFromAvatar": true,
+  "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
   "order": [
     "hero",
+    "wave",
     "socials",
     "about",
     "stack",
     "projects",
     "stats",
     "streak",
-    "wave",
     "buttons"
   ],
   "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "",
+    "name": "itzmr",
     "subtitle": "I like modifying Windows",
     "typing": true,
     "avatarShape": "cookie",
@@ -28,6 +28,10 @@
       {
         "icon": "location_on",
         "label": "Russia"
+      },
+      {
+        "icon": "code",
+        "label": "100% ne vibecoder :)"
       }
     ]
   },
@@ -36,7 +40,7 @@
     "items": [
       {
         "icon": "person",
-        "label": "Developer and designer"
+        "label": "Developer"
       },
       {
         "icon": "code",
@@ -72,30 +76,21 @@
             "label": "Rust"
           },
           {
-            "icon": "brand:javascript",
-            "label": "JavaScript"
+            "icon": "brand:cplusplus",
+            "label": "C#"
           },
           {
-            "icon": "brand:github",
-            "label": "C#"
+            "icon": "brand:javascript",
+            "label": "JavaScript"
           }
         ]
       }
     ]
   },
   "projects": {
-    "source": "manual",
-    "repos": [
-      "Restartify",
-      "nebulavisuals",
-      "clearifyos-installer",
-      "pb95-lang-patcher"
-    ],
-    "overrides": {
-      "Restartify": {
-        "icon": "brand:openjdk"
-      }
-    },
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
   },
@@ -120,11 +115,7 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/itzmrazotyalin"
-      },
-      {
-        "icon": "brand:discord",
-        "url": "https://discord.com/itzmrazotyalin"
+        "url": "https://t.me/ItzMrazotyaLin"
       }
     ],
     "variant": "chip",
@@ -136,7 +127,7 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://example.com",
+        "url": "https://itzmrazotyalin.github.io",
         "style": "filled"
       },
       {
@@ -145,6 +136,7 @@
         "url": "",
         "style": "tonal"
       }
-    ]
+    ],
+    "card": false
   }
 }
