@@ -1,5 +1,5 @@
 {
- "key": "ea473c1",
+ "key": "62673982",
  "stars": 0,
  "contributions": 139,
  "repos": 12,
@@ -113,9 +113,13 @@
    {
     "c": 8,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
