@@ -12,7 +12,7 @@
 
 <a href="https://github.com/ItzMrazotyaLin/Restartify"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-restartify-dark.svg"><img src="assets/project-restartify-light.svg" width="49%" alt="Restartify"></picture></a>&nbsp;<a href="https://github.com/ItzMrazotyaLin/clearifyos-pe-builder"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-clearifyos-pe-builder-dark.svg"><img src="assets/project-clearifyos-pe-builder-light.svg" width="49%" alt="clearifyos-pe-builder"></picture></a>
 
-<a href="https://github.com/ItzMrazotyaLin/rust-example"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-rust-example-dark.svg"><img src="assets/project-rust-example-light.svg" width="49%" alt="rust-example"></picture></a>&nbsp;<a href="https://github.com/ItzMrazotyaLin/TARGET"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-target-dark.svg"><img src="assets/project-target-light.svg" width="49%" alt="TARGET"></picture></a>
+<a href="https://github.com/ItzMrazotyaLin/rust-example"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-rust-example-dark.svg"><img src="assets/project-rust-example-light.svg" width="49%" alt="rust-example"></picture></a>&nbsp;<a href="https://github.com/ItzMrazotyaLin/Silk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-silk-dark.svg"><img src="assets/project-silk-light.svg" width="49%" alt="Silk"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
